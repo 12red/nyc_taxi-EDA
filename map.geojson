@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[-74.5,40.302345],[-73.300255,40.302345],[-73.300255,41.09988],[-74.5,41.09988],[-74.5,40.302345]]]},"properties":{"name":"NYC Taxi"}}]}
